@@ -13,8 +13,8 @@ def cal_grade(marks):
         return "F"
         
 def add_student(roll_no,name,marks):
-    if not roll_no and not name and not marks:
-        raise ValueError("all field are req")
+    if not roll_no :
+        raise ValueError("roll is req")
     
     grade = cal_grade(marks) # already getting invoked
     student = {

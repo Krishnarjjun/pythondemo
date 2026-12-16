@@ -4,4 +4,5 @@ print("SMS")
 print(student["name"])
 print(student["roll_no"])
 print(student["marks"])
-print(student["garde"])
+print(student["grade" \
+""])
